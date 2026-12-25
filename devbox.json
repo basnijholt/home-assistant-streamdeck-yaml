@@ -3,7 +3,7 @@
   "packages": [
     "uv@0.9.18",
     "python@3.14",
-    "hidapi@0.15.0",
+    "hidapi@0.16.0",
     "libusb1@1.0.29",
     "cairo@1.18.4"
   ],

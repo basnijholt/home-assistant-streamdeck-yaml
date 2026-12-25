@@ -93,51 +93,41 @@
       "last_modified": "2025-12-11T04:04:52Z",
       "resolved": "github:NixOS/nixpkgs/5d6bdbddb4695a62f0d00a3620b37a15275a5093?lastModified=1765425892&narHash=sha256-jlQpSkg2sK6IJVzTQBDyRxQZgKADC2HKMRfGCSgNMHo%3D"
     },
-    "hidapi@0.15.0": {
-      "last_modified": "2025-11-23T21:50:36Z",
-      "resolved": "github:NixOS/nixpkgs/ee09932cedcef15aaf476f9343d1dea2cb77e261#hidapi",
+    "hidapi@0.16.0": {
+      "last_modified": "2026-12-24T13:03:40Z",
+      "resolved": "github:NixOS/nixpkgs/c6886d43ba48ee635b6fdd0959ce725b4d72efd2#hidapi",
       "source": "devbox-search",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/kg7h6ah99kjrbnsndgf3jw6wpfhnqagj-hidapi-0.15.0",
+              "path": "/nix/store/8hwcsxdppbq4ybil4rbp5faf8b5b5zzr-hidapi-0.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/kg7h6ah99kjrbnsndgf3jw6wpfhnqagj-hidapi-0.15.0"
+          "store_path": "/nix/store/8hwcsxdppbq4ybil4rbp5faf8b5b5zzr-hidapi-0.16.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/g87d1qv3i6pggm4p7ky2xm15x06aqyqr-hidapi-0.15.0",
+              "path": "/nix/store/kwqdvjhqxydy2y84rmg0lipwbv8y03ji-hidapi-0.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/g87d1qv3i6pggm4p7ky2xm15x06aqyqr-hidapi-0.15.0"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/9dcvvs1fk2914g0d9h1m7wspfbqgn8z4-hidapi-0.15.0",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/9dcvvs1fk2914g0d9h1m7wspfbqgn8z4-hidapi-0.15.0"
+          "store_path": "/nix/store/kwqdvjhqxydy2y84rmg0lipwbv8y03ji-hidapi-0.16.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/s1jxcydakf1862wgcny3ac02hwcs9dwc-hidapi-0.15.0",
+              "path": "/nix/store/4mq7014zcnj5p4ccmmcq2pqh84yy6vzj-hidapi-0.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/s1jxcydakf1862wgcny3ac02hwcs9dwc-hidapi-0.15.0"
+          "store_path": "/nix/store/4mq7014zcnj5p4ccmmcq2pqh84yy6vzj-hidapi-0.16.0"
         }
       }
     },
@@ -223,7 +213,7 @@
     },
     "python@3.14": {
       "last_modified": "2025-11-23T21:50:36Z",
-      "plugin_version": "0.0.4",
+      "plugin_version": "0.0.5",
       "resolved": "github:NixOS/nixpkgs/ee09932cedcef15aaf476f9343d1dea2cb77e261#python314",
       "source": "devbox-search",
       "version": "3.14.0",
